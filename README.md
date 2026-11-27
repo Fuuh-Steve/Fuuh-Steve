@@ -1,105 +1,144 @@
-<h1 align="center">Hi 👋, I'm Fu-uh Steve</h1>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<h3 align="center">
-Passionate Software Developer | STEM Enthusiast | Full-Stack Web Developer
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=220&section=header&text=Fu-uh%20Steve&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20STEM%20Enthusiast%20%7C%20Product%20Builder&descSize=18&descAlignY=60" alt="Header" width="100%"/>
 
-<p align="center">
-Building innovative solutions that connect people, solve real-world problems, and create meaningful digital experiences.
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=50&lines=Building+solutions+that+connect+people;Full-Stack+Web+Developer+(React+%26+Next.js);Currently+building+ConnekT+%F0%9F%9A%80;Open+to+impactful+collaborations+%F0%9F%A4%9D" alt="Typing animation" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Fuuh-Steve&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+<a href="https://github.com/Fuuh-Steve?tab=followers"><img src="https://img.shields.io/github/followers/Fuuh-Steve?style=flat-square&logo=github&color=181717" alt="Followers" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/Fuuh-Steve"><img src="https://img.shields.io/badge/GitHub-Fuuh--Steve-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/fu-uh-steve"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://x.com/FuuhSteve1"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="mailto:fuuhsteve10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 STEM Student with a strong passion for technology and innovation.
-- 💻 Full-Stack Developer specializing in modern web technologies.
-- 🌱 Currently working on **ConnekT**, a student-recruiter networking platform.
-- 🔍 Interested in Software Engineering, Artificial Intelligence, Cloud Computing, and Product Development.
-- 🤝 Open to collaborations on impactful tech projects.
-- 📚 Continuously learning and improving my skills in modern software development.
+I'm a STEM student and full-stack developer who builds modern, scalable web applications. I care about clean architecture, good user experience, and technology that solves real problems and opens opportunities for others.
+
+```ts
+const steve = {
+  role: "Full-Stack Developer",
+  focus: ["Web Apps", "Product Development", "Cloud", "AI"],
+  currentlyBuilding: "ConnekT",
+  currentlyLearning: ["System Design", "Cloud Computing", "Applied AI"],
+  openTo: ["Collaborations", "Internships", "Open-source"],
+  funFact: "Most of my best ideas arrive at 4 AM ☕",
+};
+```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css)
+<div align="center">
 
-### Backend & Database
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,supabase,postgres,git,github,vscode,figma&perline=12" alt="Tech stack" />
 
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+</div>
 
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
+| Area | Technologies |
+|------|--------------|
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS |
+| **Backend** | Node.js · Supabase |
+| **Database** | PostgreSQL |
+| **Languages** | JavaScript · TypeScript |
+| **Tools** | Git · GitHub · VS Code · Figma |
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Project
 
-### 🚀 ConnekT
-A modern recruitment platform connecting students, graduates, and recruiters.
+<div align="center">
 
-**Features**
-- User Authentication
-- Job Posting & Management
-- Internship Discovery
-- Applicant Tracking
-- Recruiter Dashboard
-- Admin Analytics
-- Profile Management
+### 🔗 ConnekT
+**A modern recruitment platform connecting students, graduates, and recruiters.**
 
-**Tech Stack**
-- Next.js
-- React
+<img src="https://img.shields.io/badge/Status-In%20Development-22c55e?style=for-the-badge" alt="Status"/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**✨ Key Features**
+- 🔐 Secure user authentication
+- 💼 Job posting & management
+- 🎓 Internship discovery
+- 📋 Applicant tracking
+- 🧑‍💼 Recruiter dashboard
+- 📊 Admin analytics
+- 👤 Profile management
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Built With**
+- Next.js & React
 - TypeScript
 - Tailwind CSS
 - Supabase
 - PostgreSQL
 
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fuuh-Steve&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fuuh-Steve&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fuuh-Steve&layout=compact&theme=tokyonight" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌍 Connect With Me
+## 📊 GitHub Analytics
 
-- GitHub: https://github.com/Fuuh-Steve
-- LinkedIn: https://linkedin.com/in/fu-uh-steve
-- Email: fuuhsteve10@gmail.com
-- X: https://x.com/FuuhSteve1
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Fuuh-Steve&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fuuh-Steve&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Fuuh-Steve&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak stats" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fuuh-Steve&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Activity graph" width="95%" />
+
+</div>
 
 ---
 
-## 💡 Motto
+## 🐍 Contribution Snake
 
-> "Technology becomes meaningful when it solves real problems and creates opportunities for others."
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fuuh-Steve/Fuuh-Steve/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fuuh-Steve/Fuuh-Steve/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Fuuh-Steve/Fuuh-Steve/output/github-snake.svg" />
+</picture>
+
+</div>
 
 ---
 
-⭐ Feel free to explore my repositories and connect with me!
+## 🤝 Let's Connect
+
+I'm always open to conversations about software, product ideas, and collaboration. If you're building something meaningful, reach out.
+
+<div align="center">
+
+> *"Technology becomes meaningful when it solves real problems and creates opportunities for others."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=120&section=footer" alt="Footer" width="100%"/>
+
+</div>
